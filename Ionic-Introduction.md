@@ -35,4 +35,5 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 
 `npm install -g @angular/cli`
 
-With ❤️ by Whitney Brighton
+----
+with ❤️ by Whitney Brighton
