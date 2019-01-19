@@ -7,7 +7,6 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 ### Command Line Guide
 ##install node.js (Latest stable version)
 `npm install -g ionic cordova`
-
 `ionic start heartStoneLib tabs --type=angular`
 ##cd to project dir
 `npm i -D -E @ionic/lab`
