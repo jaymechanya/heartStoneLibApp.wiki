@@ -39,4 +39,4 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 
 ----
 
-with love by **Jayme Chanya**
+with love by Jayme Chanya
