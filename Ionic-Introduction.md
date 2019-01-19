@@ -1,0 +1,14 @@
+Welcome to the heartStoneLibApp wiki!
+Here I will keep adding more details about Ionic itself and projects notes
+
+### Let's get to know about Ionic
+Ionic is a complete open-source SDK for hybrid mobile app development created by Max Lynch, Ben Sperry and Adam Bradley of Drifty Co. in 2013. The original version was released in 2013 and built on top of AngularJS and Apache Cordova. The more recent releases, known as Ionic 3 or simply "Ionic", are built on Angular. Ionic provides tools and services for developing hybrid mobile apps using Web technologies like CSS, HTML5, and Sass. Apps can be built with these Web technologies and then distributed through native app stores to be installed on devices by leveraging Cordova.
+
+### Command Line Guide
+##install node.js (Latest stable version)
+`npm install -g ionic cordova`
+`ionic start heartStoneLib tabs --type=angular`
+##cd to project dir
+`npm i -D -E @ionic/lab`
+`ionic serve --lab` /*Show application in both Android and iOS view --port=8200*/
+`ionic serve` /*Show application in full screen for inspection--port=8100*/
