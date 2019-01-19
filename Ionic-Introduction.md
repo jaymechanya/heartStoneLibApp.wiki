@@ -22,3 +22,12 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 
 `git clone git@github.com:Jerga99/heartStoneLib-starter.git heartStoneApp`
 
+##Change git remote on Github to your own repository
+
+`git origin -v` /*To check git origin*/
+
+`git remote rm origin`
+
+`git remote add origin https://github.com/jaymechanya/heartStoneLibApp.git` /*Adding your own repo*/
+
+
