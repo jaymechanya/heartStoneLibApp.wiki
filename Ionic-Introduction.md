@@ -15,6 +15,6 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 
 `npm i -D -E @ionic/lab`
 
-`ionic serve --lab` -- /*Show application in both Android and iOS view --port=8200*/
+`ionic serve --lab`  /*Show application in both Android and iOS view --port=8200*/
 
-`ionic serve` /*-- Show application in full screen for inspection--port=8100*/
+`ionic serve`  /*-- Show application in full screen for inspection--port=8100*/
