@@ -38,6 +38,7 @@ Ionic is a complete open-source SDK for hybrid mobile app development created by
 `npm install -g @angular/cli`
 
 ##To generate a page
+
 `ionic generate page card(folder)/card-listing(page)`
 
 ----
