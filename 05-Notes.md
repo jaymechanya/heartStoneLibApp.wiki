@@ -6,4 +6,5 @@ In the completed repo, have to install Angular-devkit in order to run `ionic ser
 
 ### Heartstone Card Database
 http://hearthstonelabs.com/cards#lang=enUS
+
 https://www.hearthpwn.com/
