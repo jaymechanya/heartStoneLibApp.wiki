@@ -8,3 +8,9 @@ In the completed repo, have to install Angular-devkit in order to run `ionic ser
 http://hearthstonelabs.com/cards#lang=enUS
 
 https://www.hearthpwn.com/
+
+---
+
+`@Injectable()` is for service
+
+`@Component()` is for page/component
