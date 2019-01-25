@@ -13,4 +13,10 @@ https://www.hearthpwn.com/
 
 `@Injectable()` is for service
 
-`@Component()` is for page/component
+`@Component()` is for page/component, normally it will have objects inside
+
+`@Component({
+  selector: 'toast-example',
+  templateUrl: 'toast-example.html',
+  styleUrls: ['./toast-example.css'],
+})`
