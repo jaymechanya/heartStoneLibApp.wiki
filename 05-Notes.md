@@ -16,7 +16,11 @@ https://www.hearthpwn.com/
 `@Component()` is for page/component, normally it will have objects inside
 
 `@Component({`
+
   `selector: 'toast-example',`
+
   `templateUrl: 'toast-example.html',`
+
   `styleUrls: ['./toast-example.css'],`
+
 `})`
