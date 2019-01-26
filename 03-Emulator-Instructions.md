@@ -58,3 +58,5 @@
 **Gradle installation help for Windows from Atlassian**
 
 https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html
+
+Original docs file is saved in the root repo
