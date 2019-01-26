@@ -1,5 +1,5 @@
 
-## Mac
+# Mac
 
 ### IOS
 1. Install Xcode - get it for free from App Store
