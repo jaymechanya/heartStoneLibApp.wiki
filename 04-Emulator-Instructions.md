@@ -1,5 +1,5 @@
 
-# -------------- MAC -------------------
+## Mac
 
 ######### IOS ###########
 1. Install Xcode - get it for free from App Store
@@ -24,10 +24,7 @@
 7. ionic cordova emulate android --livereload
 
 
-***
-
-
-# -------------- WINDOWS -------------------
+## Windows
 
 ######### IOS ###########
 1. Cannot run because Xcode is not available for windows :(
