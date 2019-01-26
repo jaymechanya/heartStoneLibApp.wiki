@@ -53,3 +53,6 @@
 
 11. ionic cordova emulate android --livereload
 
+**Gradle installation help from Atlassian**
+
+https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html
