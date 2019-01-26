@@ -59,4 +59,4 @@
 
 https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html
 
-Original docs .pdf file is saved in src/assets/files
+Original docs .pdf file is saved in src/assets/files directory
