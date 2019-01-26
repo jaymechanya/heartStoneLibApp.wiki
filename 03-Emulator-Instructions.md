@@ -36,7 +36,7 @@
 
 3. Create a new directory C:\Gradle with File Explorer. -> or directory of your choice
 
-4. Unpack your downloaded gradle binary to C:\Gradle
+4. Unpack your downloaded gradle binary to `C:\Gradle`
 
 5. In File Explorer right-click on the This PC (or Computer) icon, then click Properties -> Advanced System Settings -> Environmental Variables.
 
