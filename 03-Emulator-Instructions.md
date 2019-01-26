@@ -53,6 +53,8 @@
 
 11. `ionic cordova emulate android --livereload`
 
+**You need to keep the emulator device in Android Studio running while executing this command
+
 ---
 
 **Gradle installation help for Windows from Atlassian**
