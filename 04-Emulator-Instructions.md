@@ -1,13 +1,13 @@
 
 ## Mac
 
-######### IOS ###########
+### IOS
 1. Install Xcode - get it for free from App Store
    -> it will ask you to accept licence in terminal, just follow instruction and type accept
 
 2. ionic cordova emulate ios --livereload
 
-######### ANDROID ###########
+### ANDROID
 1. Download and install android studtio
 
 2. We need to install gradle - (gradle is system to help you build your code for emulator)
