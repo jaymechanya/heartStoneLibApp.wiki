@@ -24,12 +24,12 @@
 7. ionic cordova emulate android --livereload
 
 
-## Windows
+# Windows
 
-######### IOS ###########
+### iOS
 1. Cannot run because Xcode is not available for windows :(
 
-######### ANDROID ###########
+### Android
 1. Download and install android studtio
 
 2. Download latest gradle binary - https://gradle.org/releases/
