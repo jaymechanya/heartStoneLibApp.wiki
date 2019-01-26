@@ -26,3 +26,9 @@ Normally component will have objects inside
   `styleUrls: ['./toast-example.css'],`
 
 `})`
+
+---
+
+### To update ionic version
+
+`npm i -g ionic`
