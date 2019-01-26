@@ -12,7 +12,7 @@
 
 2. We need to install gradle - (gradle is system to help you build your code for emulator)
 
-3. brew install gradle
+3. `brew install gradle`
     -> if you don't have homebrew go to official website https://brew.sh/ and copy command for installation
 
 4. Run you Android studio and create empty project in order to install all of the, updates, SDKs and packages.
@@ -21,7 +21,7 @@
 
 6. All done (:
 
-7. ionic cordova emulate android --livereload
+7. `ionic cordova emulate android --livereload`
 
 
 # Windows
@@ -43,7 +43,7 @@
 6. Under System Variables select Path, then click Edit. Add an entry for C:\Gradle\gradle-4.9\bin. Click OK to save.
   -> Image Tutorial: https://www.computerhope.com/issues/ch000549.htm
 
-7. Open a console (or a Windows command prompt) and run gradle -v to run gradle and display the version, e.g.:
+7. Open a console (or a Windows command prompt) and run `gradle -v` to run gradle and display the version, e.g.:
 
 8. Run you Android studio and create empty project in order to install all of the, updates, SDKs and packages.
 
@@ -51,7 +51,7 @@
 
 10. All done (:
 
-11. ionic cordova emulate android --livereload
+11. `ionic cordova emulate android --livereload`
 
 ---
 
