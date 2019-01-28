@@ -75,15 +75,15 @@ Good Luck, Have fun (:
 6. Don't forget we are receiving our favorite cards as a object so we need to transform it to array
 
   HINT: You can use function that will transform object from storage to card array.
-    getFavoriteCardList(favoriteCards: any): Card[] {
-      if (favoriteCards) {
-        return Object.keys(favoriteCards)
-          .filter(key => favoriteCards[key])
-          .map(key => favoriteCards[key])
-      }
+    `getFavoriteCardList(favoriteCards: any): Card[] {`
+      `if (favoriteCards) {`
+        `return Object.keys(favoriteCards)`
+          `.filter(key => favoriteCards[key])`
+          `.map(key => favoriteCards[key])`
+      `}`
 
-      return [];
-    }
+      `return [];`
+    `}`
 
 7. Get a break now and compare your code with me.
 
