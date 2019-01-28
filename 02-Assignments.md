@@ -59,11 +59,15 @@ Good Luck, Have fun (:
 ############### Assigment 3 ################# Advanced Assigment
 
 1. Create new page in "card/card-favorite" with name CardFavoritePage
+
    -> don't forget to provide it to card.module
 
 2. Create routing to favorite card page
+
    -> create new route with path of "favorite" and outlet of "favorite"
+
    -> create new outlet in HTML or change current contact outlet
+
    -> change name of outlet and choose icon of your choice
 
 3. Test your new navigation to favorite card page, you can display just some H1 on screen
