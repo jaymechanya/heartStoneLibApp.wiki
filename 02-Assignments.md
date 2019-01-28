@@ -76,21 +76,21 @@ Good Luck, Have fun (:
 
   HINT: You can use function that will transform object from storage to card array.
 
-    `getFavoriteCardList(favoriteCards: any): Card[] {`
+    getFavoriteCardList(favoriteCards: any): Card[] {
 
-      `if (favoriteCards) {`
+      if (favoriteCards) {
 
-        `return Object.keys(favoriteCards)`
+        return Object.keys(favoriteCards)
 
-          `.filter(key => favoriteCards[key])`
+          .filter(key => favoriteCards[key])
 
-          `.map(key => favoriteCards[key])`
+          .map(key => favoriteCards[key])
 
-      `}`
+      }
 
-      `return [];`
+      return [];
 
-    `}`
+    }
 
 7. Get a break now and compare your code with me.
 
