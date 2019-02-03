@@ -45,7 +45,5 @@ You may somehow opout, open another terminal an run `ionic telemetry on` to be a
 
 ---
 
-With Cordova, it cannot be recognized by the browser so you need to add browser with this command
-
-`ionic cordova platform add browser` 
+`chrome://inspect` 
 
