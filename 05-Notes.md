@@ -47,3 +47,16 @@ You may somehow opout, open another terminal an run `ionic telemetry on` to be a
 
 `chrome://inspect` 
 
+---
+
+### Ionic and Angular update
+
+`rm -rf node_modules`
+
+`ng update @angular/cli @angular/core`
+
+`npm install -g ionic@latest`
+
+`npm install -g cordova`
+
+
